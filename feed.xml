@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>연구자의 얼음 위 영어노트</title>
+    <link>https://jihasim9-oss.github.io/</link>
+    <atom:link href="https://jihasim9-oss.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>박사 마무리와 서울 포닥 준비, 쇼트트랙, 영어 스피킹 공부 기록.</description>
+    <language>ko</language>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <item>
+      <title>1월 토익스피킹 IH 한 달 독학 계획｜2027 시험 일정 정리 &amp; 매일 10분 영어 스피킹 루틴</title>
+      <link>https://jihasim9-oss.github.io/posts/toeic-speaking-ih-plan.html</link>
+      <guid isPermaLink="true">https://jihasim9-oss.github.io/posts/toeic-speaking-ih-plan.html</guid>
+      <category>토스 IH &amp; 영어 기록</category>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+      <description>2027년 1월 토익스피킹 IH를 목표로 4주 독학 커리큘럼과 매일 밤 11시 10분 10분 영어 전화 스피킹 루틴을 시작한 기록입니다.</description>
+    </item>
+  </channel>
+</rss>
