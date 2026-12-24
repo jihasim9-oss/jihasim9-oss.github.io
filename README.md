@@ -11,7 +11,8 @@
 - `index.html` — 홈 (블로그 소개, 카테고리, 글 목록)
 - `about.html` — 소개
 - `privacy.html` — 개인정보처리방침 (광고·쿠키 안내)
-- `posts/toeic-speaking-ih-plan.html` — 첫 글
+- `posts/toeic-speaking-ih-plan.html` — 첫 글 (토익스피킹 IH 계획)
+- `posts/seoul-ice-rink-comparison.html` — 둘째 글 (서울 동북권 실내 빙상장 비교)
 - `style.css` — 공통 스타일 원본 (라이트/다크 대응). 각 HTML의 `<style>` 블록에 같은 내용이 인라인되어 있어, 스타일을 바꿀 때는 `style.css`와 각 HTML의 `<style>` 블록을 함께 수정합니다.
 - `assets/favicon.svg` — 파비콘
 - `sitemap.xml`, `robots.txt`, `feed.xml`, `404.html`, `.nojekyll`
