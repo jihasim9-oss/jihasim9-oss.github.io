@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>박사 마무리 &amp; 포닥 이직 준비 체크리스트｜학위논문·서류·이사·일정 한눈에 정리 — 연구자의 얼음 위 영어노트</title>
+  <meta name="description" content="박사 디펜스 직후부터 포닥(박사후연구원) 출근 전까지 D-60·D-30·D-14·D-7·첫 주 타임라인과 학위논문 제출·졸업 행정, 임용계약서·4대보험·퇴직금·제출 서류, 전입신고·확정일자·자동차 주소 변경·이사 정산, 출근 전 영어 스피킹 루틴까지 한 장에 정리한 체크리스트입니다.">
+  <meta name="author" content="빙상포닥">
+  <meta name="keywords" content="박사 졸업 체크리스트, 포닥 준비, 박사후연구원 임용 서류, 학위논문 제출, 임용계약서, 4대보험, 퇴직금, 전입신고, 확정일자, 자동차 주소변경, 이사 체크리스트">
+  <link rel="canonical" href="https://jihasim9-oss.github.io/posts/phd-to-postdoc-checklist.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet"></noscript>
+  <style>
+/* 연구자의 얼음 위 영어노트 — minimal white blog theme */
+:root {
+  --bg: #ffffff;
+  --surface: #f7f8fa;
+  --surface-2: #eef1f5;
+  --text: #1a1d23;
+  --text-muted: #5b6472;
+  --border: #e3e7ed;
+  --accent: #1f6feb;
+  --accent-soft: #e8f1ff;
+  --accent-contrast: #ffffff;
+  --ice: #2b8fd0;
+  --radius: 14px;
+  --shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(15, 23, 42, 0.05);
+  --font: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, -apple-system, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12151a;
+    --surface: #1a1e25;
+    --surface-2: #222731;
+    --text: #e8ecf2;
+    --text-muted: #9aa7b8;
+    --border: #2c333f;
+    --accent: #6aa8ff;
+    --accent-soft: #1c2a3f;
+    --accent-contrast: #0b1220;
+    --ice: #6cc3f2;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.8;
+  letter-spacing: -0.01em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+img { max-width: 100%; height: auto; }
+
+.wrap {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.site-header {
+  border-bottom: 1px solid var(--border);
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: saturate(160%) blur(10px);
+}
+
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 64px;
+  max-width: 980px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  font-weight: 700;
+  font-size: 1.02rem;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+.brand:hover { text-decoration: none; }
+
+.brand .mark {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 1rem;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.site-nav a:hover { background: var(--surface); color: var(--text); }
+.site-nav a[aria-current="page"] { background: var(--accent-soft); color: var(--accent); }
+
+/* Hero */
+.hero {
+  padding: 56px 0 32px;
+}
+
+.hero .kicker {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ice);
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  margin: 0 0 14px;
+  font-size: clamp(1.8rem, 4.5vw, 2.5rem);
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+}
+
+.hero p.lead {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+/* Category strip */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 8px 0 44px;
+}
+
+.cat-card {
+  display: block;
+  padding: 18px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color .15s ease, transform .15s ease;
+}
+
+.cat-card:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.cat-card .cat-name { display: block; font-weight: 700; font-size: 0.98rem; }
+.cat-card .cat-desc { display: block; margin-top: 4px; font-size: 0.84rem; color: var(--text-muted); line-height: 1.55; }
+
+/* Sections */
+.section-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 18px;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+}
+
+.section-title .count { font-size: 0.85rem; font-weight: 500; color: var(--text-muted); }
+
+/* Post list */
+.post-list {
+  list-style: none;
+  margin: 0 0 56px;
+  padding: 0;
+  display: grid;
+  gap: 16px;
+}
+
+.post-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  padding: 24px 24px 20px;
+  box-shadow: var(--shadow);
+  transition: border-color .15s ease, transform .15s ease;
+}
+
+.post-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+
+.post-card .meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.post-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  line-height: 1.45;
+  letter-spacing: -0.02em;
+}
+
+.post-card h3 a { color: var(--text); }
+.post-card h3 a:hover { color: var(--accent); text-decoration: none; }
+
+.post-card p.excerpt {
+  margin: 0 0 12px;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.read-more { font-size: 0.9rem; font-weight: 600; }
+
+/* Empty state */
+.empty {
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* Article */
+.article { padding: 44px 0 24px; }
+
+.article-header { margin-bottom: 30px; }
+
+.article-header .meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.article-header h1 {
+  margin: 0 0 14px;
+  font-size: clamp(1.6rem, 4vw, 2.15rem);
+  line-height: 1.35;
+  letter-spacing: -0.03em;
+}
+
+.article-header .dek {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 1.02rem;
+}
+
+.article-body h2 {
+  margin: 44px 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.32rem;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+}
+
+.article-body h3 {
+  margin: 28px 0 10px;
+  font-size: 1.08rem;
+  letter-spacing: -0.02em;
+}
+
+.article-body p { margin: 0 0 16px; }
+
+.article-body ul, .article-body ol { margin: 0 0 18px; padding-left: 1.3em; }
+.article-body li { margin: 6px 0; }
+
+.article-body strong { font-weight: 700; }
+
+.article-body blockquote {
+  margin: 22px 0;
+  padding: 14px 18px;
+  border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  background: var(--surface);
+  color: var(--text-muted);
+}
+
+/* Tables */
+.table-wrap {
+  overflow-x: auto;
+  margin: 18px 0 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  min-width: 520px;
+}
+
+th, td {
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  background: var(--surface-2);
+  font-weight: 700;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:hover td { background: var(--surface); }
+
+/* Callout boxes */
+.box {
+  margin: 22px 0;
+  padding: 18px 20px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.95rem;
+}
+
+.box .box-title {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+.box.tip { border-color: color-mix(in srgb, var(--accent) 35%, var(--border)); background: var(--accent-soft); }
+.box.tip .box-title { color: var(--accent); }
+
+.box.warn { border-color: #f0c36d; background: #fff8e6; color: #4a3a12; }
+.box.warn .box-title { color: #9a6b00; }
+
+@media (prefers-color-scheme: dark) {
+  .box.warn { border-color: #6b551f; background: #2a2413; color: #f1e2b8; }
+  .box.warn .box-title { color: #f0c36d; }
+}
+
+/* Correction list */
+.fix-list {
+  list-style: none;
+  margin: 16px 0 24px;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.fix-item {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  font-size: 0.95rem;
+}
+
+.fix-item .wrong { color: var(--text-muted); text-decoration: line-through; text-decoration-color: color-mix(in srgb, #d9534f 70%, transparent); }
+.fix-item .arrow { color: var(--text-muted); font-weight: 700; }
+.fix-item .right { font-weight: 700; color: var(--text); }
+.fix-item .note { grid-column: 1 / -1; font-size: 0.84rem; color: var(--text-muted); margin-top: -2px; }
+
+@media (max-width: 560px) {
+  .fix-item { grid-template-columns: 1fr; gap: 4px; }
+  .fix-item .arrow { display: none; }
+  .fix-item .wrong::before { content: "✗ "; }
+  .fix-item .right::before { content: "✓ "; }
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 34px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  margin: 0;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text-muted);
+  font-size: 0.84rem;
+}
+
+/* Post footer nav */
+.post-footer {
+  margin-top: 34px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.92rem;
+}
+
+/* Generic page */
+.page { padding: 48px 0 56px; }
+
+.page h1 {
+  margin: 0 0 8px;
+  font-size: clamp(1.7rem, 4vw, 2.2rem);
+  letter-spacing: -0.03em;
+}
+
+.page .subtitle { color: var(--text-muted); margin: 0 0 32px; }
+
+.page h2 {
+  margin: 34px 0 12px;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+}
+
+.page p, .page li { color: var(--text); }
+.page .muted { color: var(--text-muted); font-size: 0.92rem; }
+.page ul { padding-left: 1.3em; }
+.page li { margin: 6px 0; }
+
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  margin: 0 0 30px;
+}
+
+.avatar {
+  flex: 0 0 auto;
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 1.6rem;
+}
+
+.profile-card .name { font-weight: 700; font-size: 1.1rem; margin: 0 0 2px; }
+.profile-card .role { color: var(--text-muted); font-size: 0.9rem; margin: 0; }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 28px 0 40px;
+  margin-top: 24px;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.site-footer .wrap {
+  max-width: 980px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.site-footer nav { display: flex; gap: 14px; flex-wrap: wrap; }
+.site-footer a { color: var(--text-muted); }
+.site-footer a:hover { color: var(--accent); }
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  padding: 8px 12px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  z-index: 100;
+}
+.skip-link:focus { left: 8px; top: 8px; }
+
+@media (max-width: 700px) {
+  body { font-size: 16px; }
+  .categories { grid-template-columns: 1fr; }
+  .hero { padding: 40px 0 24px; }
+  .post-card { padding: 20px 18px 16px; }
+  .article { padding: 32px 0 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+  </style>
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="연구자의 얼음 위 영어노트">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="박사 마무리 &amp; 포닥 이직 준비 체크리스트｜학위논문·서류·이사·일정 한눈에 정리">
+  <meta property="og:description" content="D-60부터 첫 주까지 타임라인, 학위논문·졸업 행정, 포닥 임용계약·제출 서류, 전입신고·확정일자·자동차 주소 변경, 출근 전 리듬 관리까지 한 장 체크리스트.">
+  <meta property="og:url" content="https://jihasim9-oss.github.io/posts/phd-to-postdoc-checklist.html">
+  <meta property="article:published_time" content="2026-12-26">
+  <meta property="article:author" content="빙상포닥">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="박사 마무리 &amp; 포닥 이직 준비 체크리스트｜학위논문·서류·이사·일정 한눈에 정리">
+  <meta name="twitter:description" content="박사 디펜스 직후부터 포닥 출근 전까지 일정·서류·이사·리듬 관리 체크리스트.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "박사 마무리 & 포닥 이직 준비 체크리스트｜학위논문·서류·이사·일정 한눈에 정리",
+    "description": "박사 디펜스 직후부터 포닥(박사후연구원) 출근 전까지 D-60·D-30·D-14·D-7·첫 주 타임라인과 학위논문 제출·졸업 행정, 임용계약서·4대보험·퇴직금·제출 서류, 전입신고·확정일자·자동차 주소 변경·이사 정산, 출근 전 영어 스피킹 루틴까지 한 장에 정리한 체크리스트입니다.",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "inLanguage": "ko-KR",
+    "articleSection": "박사·포닥 & 서울 이주",
+    "keywords": ["박사 졸업", "포닥 준비", "박사후연구원", "학위논문 제출", "임용계약서", "전입신고", "확정일자", "자동차 주소변경", "이사 체크리스트"],
+    "author": { "@type": "Person", "name": "빙상포닥" },
+    "publisher": { "@type": "Person", "name": "빙상포닥" },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://jihasim9-oss.github.io/posts/phd-to-postdoc-checklist.html"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">
+        <span class="mark" aria-hidden="true">❄</span>
+        <span>연구자의 얼음 위 영어노트</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="../index.html">홈</a>
+        <a href="../about.html">소개</a>
+        <a href="../privacy.html">개인정보처리방침</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="wrap article">
+      <header class="article-header">
+        <div class="meta">
+          <span class="badge">박사·포닥 &amp; 서울 이주</span>
+          <time datetime="2026-12-26">2026년 12월 26일</time>
+          <span>· 빙상포닥</span>
+        </div>
+        <h1>박사 마무리 &amp; 포닥 이직 준비 체크리스트｜학위논문·서류·이사·일정 한눈에 정리</h1>
+        <p class="dek">디펜스가 끝났다고 모든 게 끝나는 건 아닙니다. 논문 제출부터 임용 서류, 전입신고·차량 등록, 출근 전 리듬까지 — 놓치기 쉬운 순서대로 정리했습니다.</p>
+      </header>
+
+      <div class="article-body">
+        <p>안녕하세요, 빙상포닥입니다.</p>
+        <p>박사 학위논문 심사를 마치면 당장은 홀가분하지만, 그다음부터가 사실 더 바쁩니다. 졸업 행정, 포닥(박사후연구원) 임용 서류, 지역을 옮기며 치르는 이사·전입·차량 행정까지 겹치기 때문이에요. 하나씩만 보면 어렵지 않은데, 마감이 몰려 있으면 자주 놓칩니다.</p>
+        <p>이번 글은 박사 마무리와 포닥 출근을 앞둔 연구자가 <strong>한 장에 놓고 순서대로 지워 나갈 수 있는 체크리스트</strong>입니다. 제도와 기관 규정은 매년, 기관마다 조금씩 다르므로 <strong>모든 항목은 소속 대학·포닥 기관의 공식 안내를 최우선</strong>으로 확인해 주세요. 이 글은 그 안내를 빠뜨리지 않도록 돕는 지도 역할입니다.</p>
+
+        <nav class="box" aria-label="목차">
+          <span class="box-title">이 글의 목차</span>
+          <ol style="margin: 6px 0 0; padding-left: 1.2em;">
+            <li><a href="#timeline">디펜스 직후 ~ 포닥 출근 전 타임라인 (D-60 / D-30 / D-14 / D-7 / 첫 주)</a></li>
+            <li><a href="#graduation">학위 마무리·졸업 행정 체크리스트</a></li>
+            <li><a href="#contract">포닥 임용·계약 서류 체크리스트</a></li>
+            <li><a href="#move">지역 이동·이사·차량 등록 체크리스트</a></li>
+            <li><a href="#routine">출근 전 리듬 관리 팁 (영어 스피킹·업무 정리)</a></li>
+            <li><a href="#summary">한 장 요약 체크리스트</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="timeline">1. 디펜스 직후 ~ 포닥 출근 전 타임라인</h2>
+        <p>기준 시점은 <strong>포닥 출근일(D-day)</strong>로 잡았습니다. 디펜스 일정이 따로 있다면 디펜스일을 기준으로 같은 간격을 옮겨 적으면 됩니다. 핵심은 “서류는 기관이 원하는 형식이 있고, 행정은 법정 기한이 있다”는 점이에요.</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">시점</th>
+                <th scope="col">핵심 할 일</th>
+                <th scope="col">확인 포인트</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>D-60</strong><br>(디펜스 전후)</td>
+                <td>논문 수정·심사위원 서명본 정리, 포닥 기관 인사팀에 <strong>제출 서류 목록</strong> 문의, 이사 계획·예산 세우기</td>
+                <td>학위증명서는 수여 전 어떤 서류로 대체 가능한지 미리 질문. 이사는 성수기(2월 말·8월 말)면 집 구하기를 더 앞당기기</td>
+              </tr>
+              <tr>
+                <td><strong>D-30</strong></td>
+                <td>학위논문 인쇄·제본, 도서관 리포지터리 제출, 임용계약서·서류 제출, 주거 계약</td>
+                <td>대학 논문 작성 지침의 판형·부수·마감 시각을 공지에서 직접 확인. 계약서는 서명 전에 꼭 한 번 통독</td>
+              </tr>
+              <tr>
+                <td><strong>D-14</strong></td>
+                <td>이사, <strong>전입신고(14일 이내)</strong>·확정일자, 인터넷 이전 설치 예약, 공과금 정산</td>
+                <td>전입신고 후 확정일자를 같은 날 받아 두면 마음이 편함. 통신사 이전 설치는 1~2주 전 예약</td>
+              </tr>
+              <tr>
+                <td><strong>D-7</strong></td>
+                <td>차량 주소 변경(<strong>30일 이내</strong>), 우편물 전송 신청, 서류 원본·사본 최종 점검, 연구실 인수인계·데이터 백업</td>
+                <td>신분증·통장사본·증명서 원본은 한 파일에 모으기. 기관에 주소·비상연락처 변경도 알리기</td>
+              </tr>
+              <tr>
+                <td><strong>첫 주</strong></td>
+                <td>출근 첫날 인사·보안 교육·계정 발급, 4대보험·급여명세서 확인, 연구실 자리·장비 세팅</td>
+                <td>첫 급여명세서의 공제 내역이 계약서와 맞는지 확인. 모르는 건 첫 주에 바로 질문해 두기</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="box warn">
+          <span class="box-title">기관·대학마다 일정과 방식이 다릅니다</span>
+          위 타임라인은 일반적인 순서를 정리한 것입니다. 논문 제출 마감, 증명서 발급 방식, 임용 서류 목록, 건강검진 요구 여부는 대학과 기관 규정에 따라 다르므로 <strong>반드시 소속 기관의 공지·인사팀 안내를 먼저 확인</strong>하세요. 법정 기한(전입신고 14일, 자동차 변경등록 30일)은 아래 본문에 따로 표시해 두었습니다.
+        </div>
+
+        <h2 id="graduation">2. 학위 마무리·졸업 행정 체크리스트</h2>
+        <p>디펜스 통과가 곧 졸업은 아닙니다. 논문을 규격에 맞게 제출하고, 도서관·학사 시스템에 등록하고, 증명서를 뽑아야 비로소 행정이 끝납니다.</p>
+
+        <h3>2-1. 논문 인쇄·제본 전 확인</h3>
+        <ul>
+          <li><strong>대학 학위논문 작성 지침</strong>: 표지 서식, 판형(보통 B5 계열), 여백, 줄 간격, 페이지 번호 위치를 지침 파일 그대로 따릅니다.</li>
+          <li><strong>심사위원 서명·승인 페이지</strong>: 인쇄 제출본에는 심사위원 서명이 들어가는 경우가 많습니다. 양식과 순서를 미리 확인합니다.</li>
+          <li><strong>제출 부수와 제본 방식</strong>: 중앙도서관·학과 사무실에 내는 부수가 다를 수 있고, 대학 지정 제본소만 인정하는 경우도 있습니다.</li>
+          <li><strong>마감 시각</strong>: 제출 마감이 “오후 5시”처럼 시각까지 정해지는 경우가 있습니다. 도서관·학사 공지의 날짜와 시각을 그대로 적어 두세요.</li>
+          <li><strong>인쇄 전 PDF 검수</strong>: 폰트 깨짐, 목차 페이지 번호, 그림·표 캡션, 참고문헌 자동 번호를 출력 전에 꼭 한 번 훑습니다.</li>
+        </ul>
+
+        <h3>2-2. 저작권·리포지터리 제출</h3>
+        <ul>
+          <li><strong>대학 리포지터리 제출</strong>: 중앙도서관 학위논문 제출 시스템에서 파일(PDF)을 올리고, 저작권 동의서·공개 동의 여부를 선택합니다.</li>
+          <li><strong>공개 유예(비공개) 제도</strong>: 특허 출원이나 학술지 게재 일정 때문에 일정 기간 비공개를 신청할 수 있는 대학이 많습니다. “공개가 원칙, 비공개는 사유가 있을 때”이므로 학과·도서관 안내 확인이 필요합니다.</li>
+          <li><strong>국립중앙도서관 온라인 제출</strong>: 대학이 일괄 제출하는 구조가 일반적이지만, 개인이 확인해야 하는 절차가 있는지 도서관 안내를 봅니다.</li>
+          <li><strong>학술지 논문과 출판사 계약</strong>: 이미 게재된 논문의 그림·표를 학위논문에 다시 쓸 때는 출판사 저작권 이전·라이선스 조항을 확인합니다. 프리프린트·리포지터리 공개 조건도 계약 내용에 따릅니다.</li>
+          <li><strong>기록 정리</strong>: ORCID·연구자 식별번호, 소속 기관명 변경, DOI·출판 정보를 논문 PDF와 함께 한 폴더에 정리해 둡니다.</li>
+        </ul>
+
+        <h3>2-3. 증명서: 학위수여예정증명서·졸업증명서</h3>
+        <ul>
+          <li><strong>학위 수여 전</strong>: “학위수여예정증명서” 또는 “졸업예정증명서”를 발급받을 수 있는 경우가 많습니다. 포닥 기관이 요구하는 서류 이름과 동일한지 인사팀에 문의하세요.</li>
+          <li><strong>요구 형식</strong>: 국문/영문, 원본/사본, 발급일 기준 유효기간(예: 3개월 이내), 아포스티유·공증 필요 여부까지 한 번에 확인하면 재방문을 줄일 수 있습니다.</li>
+          <li><strong>발급처</strong>: 대학 포털·학사행정 시스템의 인터넷 증명발급, 또는 학생지원팀·학사팀 방문. 학위 수여 후에는 <strong>졸업증명서</strong>와 <strong>성적증명서</strong>를 추가로 뽑아 둡니다.</li>
+        </ul>
+
+        <h3>2-4. 연구실 인수인계·데이터 백업</h3>
+        <ul>
+          <li><strong>데이터·코드</strong>: 원본 데이터, 분석 스크립트, 실험 노트, 결과 표·그림을 폴더 단위로 정리하고, 후배·동기가 이어받을 수 있도록 <strong>인수인계 문서 한 장</strong>을 남깁니다.</li>
+          <li><strong>백업</strong>: “원본 + 외장 디스크 또는 클라우드 + 다른 위치”의 3중 백업이 안전합니다. 장비를 반납하기 전에 개인 계정으로 옮길 수 있는 자료와 반드시 연구실에 남겨야 하는 자료를 구분합니다.</li>
+          <li><strong>계정·권한</strong>: 서버, 클라우드, 데이터베이스, 구독 프로그램의 관리자 권한을 담당자에게 이전하고, 퇴실 후 접근이 끊길 계정은 미리 백업합니다.</li>
+          <li><strong>공동연구·실험실</strong>: 진행 중인 공동 과제 담당자, 시약·장비·샘플 위치와 관리 방법을 정리해 공유합니다. 공동연구자에게는 새 소속과 개인 연락처를 알려 둡니다.</li>
+          <li><strong>학교 계정</strong>: 졸업 후 학교 이메일·클라우드 저장소가 언제 닫히는지 확인하고, 논문·서류·연락처를 다른 계정으로 옮깁니다.</li>
+        </ul>
+
+        <div class="box tip">
+          <span class="box-title">졸업 행정 순서 요약</span>
+          논문 규격 확인 → 인쇄·제본 → 심사위원 서명 → 도서관·리포지터리 제출 → 학위수여예정증명서 발급 → 데이터 백업·계정 정리. 이 순서만 지켜도 마감 직전의 허둥지둥은 크게 줄어듭니다.
+        </div>
+
+        <h2 id="contract">3. 포닥(박사후연구원) 임용·계약 서류 체크리스트</h2>
+        <p>포닥은 연구실 소속 학생이 아니라 <strong>고용계약을 맺은 연구자</strong>입니다. 따라서 임용계약서에서 근로조건을 확인하는 일이 무엇보다 중요합니다.</p>
+
+        <div class="box warn">
+          <span class="box-title">기관별로 상이합니다 — 인사팀 안내 우선</span>
+          아래 서류 목록과 조건은 일반적으로 요구되는 항목을 정리한 것입니다. 국가·공공기관, 대학부설연구소, 기업연구소, 박사후연구원 지원사업에 따라 <strong>서류 종류·양식·제출 기한·보수 체계·복리후생이 모두 다릅니다</strong>. 반드시 임용 기관의 인사팀이 보낸 안내 메일과 양식을 기준으로 준비하세요.
+        </div>
+
+        <h3>3-1. 임용계약서에서 꼭 확인할 7가지</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">항목</th>
+                <th scope="col">확인할 내용</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>계약 기간·갱신</strong></td>
+                <td>시작일·종료일, 재계약·갱신 조건과 평가 시점, 계약 연장 가능 기간</td>
+              </tr>
+              <tr>
+                <td><strong>보수</strong></td>
+                <td>연봉(월급) 총액, 지급일, 상여·성과급·연구활동비 유무, 세전 기준임을 확인</td>
+              </tr>
+              <tr>
+                <td><strong>근무 조건</strong></td>
+                <td>근무지, 주당 근무시간, 휴가·방학·유연근무·재택 여부</td>
+              </tr>
+              <tr>
+                <td><strong>4대보험</strong></td>
+                <td>국민연금·건강보험·고용보험·산재보험 가입 여부와 본인 부담 방식</td>
+              </tr>
+              <tr>
+                <td><strong>퇴직금·퇴직연금</strong></td>
+                <td>근로자퇴직급여보장법상 퇴직금은 1년 이상 계속 근로한 경우 지급 의무가 있습니다. 1년 미만 계약이면 법정 의무는 없으나, 기관 규정으로 퇴직연금·적립금을 운영하는 경우가 있으니 계약서와 인사팀 안내로 확인하세요.</td>
+              </tr>
+              <tr>
+                <td><strong>업무·지식재산권</strong></td>
+                <td>담당 과제, 논문·특허·발명의 귀속과 성과 배분, 겸직·외부활동 제한</td>
+              </tr>
+              <tr>
+                <td><strong>해지·퇴사 절차</strong></td>
+                <td>중도 퇴사 시 통보 기간, 계약 해지 사유, 퇴사 후 연구 성과·데이터 처리</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>3-2. 임용·등록 때 자주 요구되는 서류</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">서류</th>
+                <th scope="col">준비 포인트</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>임용지원서·지원서</strong></td>
+                <td>기관 양식 그대로 작성. 학력·경력 공백 기간은 사유를 간단히 메모</td>
+              </tr>
+              <tr>
+                <td><strong>이력서·CV</strong></td>
+                <td>학위, 소속, 연구실적, 수상, 기술 스택을 최신순으로 정리</td>
+              </tr>
+              <tr>
+                <td><strong>대표 연구실적 목록</strong></td>
+                <td>“최근 5년 대표 논문 N편”처럼 편수를 지정하는 경우가 많음. 양식의 기재 순서·저자 표시를 따르기</td>
+              </tr>
+              <tr>
+                <td><strong>추천서</strong></td>
+                <td>보통 2~3통. 추천인에게 요청 사실·양식·제출처·마감일을 미리 전달하고, 제출 방식(직접 제출/봉인/온라인) 확인</td>
+              </tr>
+              <tr>
+                <td><strong>학위증명서 또는 학위수여예정증명서</strong></td>
+                <td>학위 수여 전이면 예정증명서나 심사 통과 관련 서류로 대체 가능한지 인사팀에 문의</td>
+              </tr>
+              <tr>
+                <td><strong>성적증명서</strong></td>
+                <td>학부·대학원 성적을 요구하는 기관이 있음. 발급일 기준 유효기간 확인</td>
+              </tr>
+              <tr>
+                <td><strong>연구계획서·박사논문 요약</strong></td>
+                <td>과제와 연결되는 1~2쪽 요약이 요구되기도 함. 연구 질문·방법·기대 성과 순으로</td>
+              </tr>
+              <tr>
+                <td><strong>건강검진 결과서</strong></td>
+                <td>기관·직종에 따라 요구. 검사 항목과 유효기간(예: 3개월)이 정해져 있으니 안내된 항목만 받기</td>
+              </tr>
+              <tr>
+                <td><strong>통장사본·신분증 사본·사진</strong></td>
+                <td>급여 지급 계좌 명의가 본인인지 확인. 사진은 규격(반명함 등) 확인</td>
+              </tr>
+              <tr>
+                <td><strong>동의서·서약서</strong></td>
+                <td>개인정보 수집·이용 동의서, 청렴서약서, 보안서약서 등 기관 양식에 서명</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>해외에 체류하거나 해외에서 입국하는 경우에는 <strong>비자·체류 자격</strong>이 별도로 필요할 수 있습니다. 체류 자격과 입국 절차는 출입국·외국인청 또는 기관의 국제협력·인사 담당 부서에 확인하는 것이 가장 정확합니다.</p>
+
+        <h3>3-3. 첫 급여명세서로 확인할 것</h3>
+        <ul>
+          <li>계약서의 보수(세전)와 급여명세서 지급 항목이 일치하는지</li>
+          <li>국민연금·건강보험·고용보험·산재보험 공제 내역과 본인 부담액</li>
+          <li>소득세·지방소득세 등 세금 공제, 각종 수당·연구활동비 지급 구분</li>
+          <li>급여 이체 계좌와 지급일, 실수령액</li>
+        </ul>
+        <p>금액이나 공제 항목이 계약서와 다르면 그냥 넘기지 말고 <strong>인사·회계 담당자에게 첫 달 안에 문의</strong>해 두는 게 좋습니다.</p>
+
+        <h2 id="move">4. 지역 이동·이사·차량 등록 체크리스트</h2>
+        <p>타지에서 서울로 올라오는 경우처럼 지역을 옮기면, 집 계약과 함께 주소와 관련된 행정을 한꺼번에 처리해야 합니다. 특히 <strong>전입신고 14일</strong>, <strong>자동차 변경등록 30일</strong>은 법정 기한이 있어 따로 챙겨야 합니다.</p>
+
+        <h3>4-1. 주거 계약 전 확인</h3>
+        <ul>
+          <li><strong>등기부등본</strong>: 소유자 이름이 임대인 신분증과 같은지, 근저당권·가압류·신탁 등 위험 요소는 없는지 확인합니다.</li>
+          <li><strong>건축물대장</strong>: 용도(주거용 여부)와 위반건축물 표기를 확인합니다. 위반건축물은 전세보증금 반환보증 가입이 어려울 수 있습니다.</li>
+          <li><strong>관리비·주차</strong>: 월세 외에 관리비에 포함된 항목, 주차비·주차 대수(차량이 있다면 필수), 계절별 추가 비용을 계약 전에 묻습니다.</li>
+          <li><strong>계약서 특약</strong>: 수리·도배·장판, 원상복구 범위, 중도 해지 조건, 보증금 반환 계좌와 시점을 문장으로 남깁니다.</li>
+          <li><strong>보증금 보호</strong>: 전세라면 보증금 반환보증(HUG·SGI 등) 가입 가능 여부를 확인하고, 계약 직후 전입신고·확정일자로 대항력과 우선변제권을 갖춥니다.</li>
+        </ul>
+
+        <h3>4-2. 이사 후 행정: 전입신고·확정일자</h3>
+        <ul>
+          <li><strong>전입신고 (14일 이내)</strong>: 이사한 날부터 14일 이내에 새 주소지로 전입신고를 합니다. 정부24 온라인 또는 주민센터에서 신청할 수 있습니다. 기한을 넘기면 과태료가 부과될 수 있습니다.</li>
+          <li><strong>확정일자</strong>: 임대차계약서 원본을 들고 주민센터를 방문하면 무료로 확정일자를 받을 수 있습니다. 온라인 신청은 지자체·정부24 안내를 확인하세요.</li>
+          <li><strong>대항력·우선변제권</strong>: 대항력은 집을 인도받고 전입신고를 마치면 생기고, 우선변제권은 여기에 확정일자까지 갖추면 보장됩니다. 이사 당일이나 다음 날 전입신고와 확정일자를 함께 처리하는 게 안전합니다.</li>
+        </ul>
+
+        <h3>4-3. 자동차 주소 변경 (30일 이내)</h3>
+        <ul>
+          <li><strong>변경등록 기한</strong>: 자동차관리법상 주소 등 변경 사유가 생기면 <strong>30일 이내</strong> 변경등록을 신청해야 하며, 지연하면 과태료가 부과될 수 있습니다.</li>
+          <li><strong>신청 방법</strong>: 자동차민원 대국민포털(ecar), 정부24, 또는 주민센터에서 신청할 수 있습니다. 주민등록 주소지 또는 실제 사용본거지로 신청 가능한지 관할 안내를 확인하세요.</li>
+          <li><strong>같이 챙길 것</strong>: 자동차등록증의 새 주소 확인, 자동차보험 주소·운전자 범위 변경(보험료가 달라질 수 있음), 거주자우선주차·아파트 주차 등록.</li>
+        </ul>
+
+        <h3>4-4. 우편물·인터넷·공과금</h3>
+        <ul>
+          <li><strong>우편물 전송</strong>: 우체국의 주거이전 우편물 전송 서비스를 이용하면 일정 기간 새 주소로 우편물을 돌려받을 수 있습니다. 인터넷우체국 또는 주민센터에서 신청합니다.</li>
+          <li><strong>주소 변경 일괄 정리</strong>: 카드·은행·보험·병원·구독 서비스의 주소를 정부24 주소 변경 서비스나 각 사이트에서 바꿉니다.</li>
+          <li><strong>전기·가스·수도</strong>: 이사 날 검침 후 정산하고, 해지·명의 변경을 신청합니다. 관리비 정산서와 영수증은 보관합니다.</li>
+          <li><strong>인터넷·TV</strong>: 이전 설치를 이사 1~2주 전에 예약하고, 약정 기간·위약금·요금 변동 여부를 확인합니다.</li>
+          <li><strong>기관 통보</strong>: 포닥 기관 인사팀에 주소·비상연락처·급여 통장 변경을 알립니다.</li>
+        </ul>
+
+        <div class="box tip">
+          <span class="box-title">이사 주간 체크리스트</span>
+          ☐ 전입신고(14일 이내) &nbsp;☐ 확정일자 &nbsp;☐ 자동차 주소 변경(30일 이내) &nbsp;☐ 보험 주소 변경 &nbsp;☐ 우편물 전송 신청 &nbsp;☐ 인터넷 이전 설치 &nbsp;☐ 전기·가스·수도 정산 &nbsp;☐ 관리사무소 주차 등록
+        </div>
+
+        <h2 id="routine">5. 출근 전 리듬 관리 팁 (영어 스피킹·업무 정리)</h2>
+        <p>서류와 이사가 끝나면 마지막 남은 건 <strong>몸과 머리를 새 일과에 맞추는 일</strong>입니다. 특히 포닥은 영어로 회의하고 발표할 일이 많으니, 출근 전 몇 주를 리듬 잡기에 쓰면 첫 달이 훨씬 수월합니다.</p>
+
+        <h3>5-1. 하루 10분 영어 스피킹 루틴</h3>
+        <ul>
+          <li><strong>시간을 고정</strong>: 매일 같은 시간에 10분을 잡습니다. 아침이든 저녁이든 “10분만”이라고 정해 두면 지속하기 쉽습니다.</li>
+          <li><strong>통화·녹음으로 말하기</strong>: 혼잣말보다 실제로 말하고 녹음해서 다시 듣는 방식이 효과적입니다. 본 블로그의 <a href="toeic-speaking-ih-plan.html">「1월 토익스피킹 IH 한 달 독학 계획」</a>과 <a href="toeic-speaking-part1-part2-templates.html">「토익스피킹 IH Part 1·2 실전 템플릿 총정리」</a>에 매일 10분 루틴과 템플릿을 정리해 두었으니, 토스를 준비하지 않더라도 발음·억양·문장 채우기 연습에 그대로 활용할 수 있습니다.</li>
+          <li><strong>자기 연구 1분 소개</strong>: “저는 ○○을 연구하는 ○○입니다. 박사 때는 ○○을 했고, 지금은 ○○을 할 계획입니다.” 30초~1분 분량의 자기소개를 입에 붙게 만들어 둡니다.</li>
+          <li><strong>논문 초록 소리 내어 읽기</strong>: 관심 논문의 초록을 하루 하나씩 소리 내어 읽고, 핵심 문장 한 개를 영어로 요약해 메모합니다.</li>
+          <li><strong>회의·세미나 표현 10개</strong>: “질문이 있습니다”, “다시 한 번 설명해 주실 수 있나요?”, “제가 이해한 바로는 ~입니다” 같은 표현을 미리 외워 둡니다.</li>
+        </ul>
+
+        <h3>5-2. 업무 정리 루틴</h3>
+        <ul>
+          <li><strong>파일·백업 규칙</strong>: 새 기관에서 쓸 폴더 구조와 파일 이름 규칙을 미리 정하고, 클라우드·외장 디스크에 백업합니다.</li>
+          <li><strong>연구 정리 노트</strong>: 박사논문의 핵심 결과, 앞으로 할 과제, 관심 논문 목록을 1~2쪽으로 요약해 둡니다. 첫 미팅에서 바로 꺼내 쓸 수 있습니다.</li>
+          <li><strong>계정·연락처 정리</strong>: 새 기관 이메일·계정을 만들고, 공동연구자·추천인에게 새 연락처를 알립니다.</li>
+          <li><strong>감사 인사</strong>: 디펜스와 추천서에 신세를 진 지도교수·심사위원·추천인에게 짧게라도 감사 메일을 보내 둡니다.</li>
+        </ul>
+
+        <h3>5-3. 몸과 생활 리듬</h3>
+        <ul>
+          <li><strong>기상 시간 맞추기</strong>: 출근 1주 전부터 기상 시간을 출근 시간에 맞춰 조금씩 당기고, 첫 주의 통근 시간을 실제로 한 번 재 봅니다.</li>
+          <li><strong>가벼운 운동</strong>: 주 3회 30분 걷기·수영·스케이트처럼 꾸준히 할 수 있는 운동 하나를 정합니다. 서울에서 빙상장을 찾는다면 <a href="seoul-ice-rink-comparison.html">「서울 동북권 실내 빙상장 비교」</a> 글도 참고해 보세요.</li>
+          <li><strong>생활 인프라 확인</strong>: 거주지 근처의 병원·약국·마트·은행 위치를 미리 찍어 두면 첫 주가 훨씬 편합니다.</li>
+        </ul>
+
+        <h2 id="summary">6. 한 장 요약 체크리스트</h2>
+        <p>출력해서 책상에 붙여 두거나 휴대폰 메모에 옮겨 적기 좋도록 네 묶음으로 다시 정리했습니다.</p>
+
+        <div class="box">
+          <span class="box-title">☐ 졸업 행정</span>
+          <ul style="margin: 6px 0 0; padding-left: 1.2em;">
+            <li>논문 작성 지침·제출 부수·마감 시각 확인</li>
+            <li>심사위원 서명본 인쇄·제본</li>
+            <li>도서관·리포지터리 제출, 저작권·공개 동의 확인</li>
+            <li>학위수여예정증명서·졸업증명서·성적증명서 발급</li>
+            <li>연구 데이터·코드 백업, 계정 권한 이전, 인수인계 문서</li>
+          </ul>
+        </div>
+
+        <div class="box">
+          <span class="box-title">☐ 포닥 임용·계약</span>
+          <ul style="margin: 6px 0 0; padding-left: 1.2em;">
+            <li>인사팀 안내 서류 목록·양식 확인</li>
+            <li>임용계약서(기간·보수·근무조건·4대보험·퇴직금·지재권·해지) 통독</li>
+            <li>지원서·CV·대표실적·추천서·학위증명서·건강검진·통장사본·신분증 사본</li>
+            <li>첫 급여명세서 공제·지급 내역 확인</li>
+          </ul>
+        </div>
+
+        <div class="box">
+          <span class="box-title">☐ 이사·차량</span>
+          <ul style="margin: 6px 0 0; padding-left: 1.2em;">
+            <li>등기부등본·건축물대장·관리비·주차 확인 후 계약</li>
+            <li>전입신고 14일 이내, 확정일자</li>
+            <li>자동차 주소 변경 30일 이내, 보험 주소 변경</li>
+            <li>우편물 전송·인터넷 이전 설치·공과금 정산</li>
+          </ul>
+        </div>
+
+        <div class="box">
+          <span class="box-title">☐ 출근 전 리듬</span>
+          <ul style="margin: 6px 0 0; padding-left: 1.2em;">
+            <li>하루 10분 영어 스피킹(자기 연구 1분 소개 포함)</li>
+            <li>파일·백업 규칙 정리, 연구 요약 노트 1~2쪽</li>
+            <li>기상·통근 시간 맞추기, 가벼운 운동 하나</li>
+          </ul>
+        </div>
+
+        <blockquote>
+          박사 마무리와 포닥 준비는 결국 “순서대로 하나씩 지우는 일”입니다. 마감이 있는 행정은 캘린더에 먼저 적어 두고, 서류는 기관 안내를 그대로 따르고, 몸은 조금씩 새 리듬에 맞춰 두면 충분합니다.
+        </blockquote>
+
+        <p>다음 글에서는 서울 1인 자취방을 구할 때 주차·관리비·등기부등본을 확인하는 방법을 더 구체적으로 정리해 보겠습니다. 새 출발 앞둔 연구자분들 모두 좋은 결과 있으시길 바랍니다!</p>
+
+        <div class="box">
+          <span class="box-title">함께 읽으면 좋은 글</span>
+          <ul style="margin: 6px 0 0; padding-left: 1.2em;">
+            <li><a href="toeic-speaking-ih-plan.html">1월 토익스피킹 IH 한 달 독학 계획｜2027 시험 일정 정리 &amp; 매일 10분 영어 스피킹 루틴</a></li>
+            <li><a href="toeic-speaking-part1-part2-templates.html">토익스피킹 IH Part 1·2 실전 템플릿 총정리｜억양·끊어 읽기·사진 묘사 30초 공식</a></li>
+            <li><a href="seoul-ice-rink-comparison.html">서울 동북권 실내 빙상장 비교｜태릉국제스케이트장 vs 고려대 아이스링크 (자유활주·요금·강습·주차)</a></li>
+          </ul>
+        </div>
+
+        <!-- AdSense 광고 영역: 심사 승인 후 이 위치에 광고 단위를 삽입할 수 있습니다. -->
+
+        <ul class="tags" aria-label="태그">
+          <li>#박사졸업</li>
+          <li>#포닥준비</li>
+          <li>#박사후연구원</li>
+          <li>#학위논문</li>
+          <li>#임용서류</li>
+          <li>#전입신고</li>
+          <li>#확정일자</li>
+          <li>#자동차주소변경</li>
+          <li>#이사체크리스트</li>
+        </ul>
+      </div>
+
+      <footer class="post-footer">
+        <a href="../index.html">← 블로그 홈으로</a>
+        <a href="../about.html">빙상포닥 소개 보기 →</a>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 연구자의 얼음 위 영어노트 · 빙상포닥</span>
+      <nav aria-label="바닥글 메뉴">
+        <a href="../about.html">소개</a>
+        <a href="../privacy.html">개인정보처리방침</a>
+        <a href="../feed.xml">RSS</a>
+        <a href="../sitemap.xml">사이트맵</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

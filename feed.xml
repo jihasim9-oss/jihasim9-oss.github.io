@@ -6,7 +6,15 @@
     <atom:link href="https://jihasim9-oss.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>박사 마무리와 서울 포닥 준비, 쇼트트랙, 영어 스피킹 공부 기록.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <item>
+      <title>박사 마무리 &amp; 포닥 이직 준비 체크리스트｜학위논문·서류·이사·일정 한눈에 정리</title>
+      <link>https://jihasim9-oss.github.io/posts/phd-to-postdoc-checklist.html</link>
+      <guid isPermaLink="true">https://jihasim9-oss.github.io/posts/phd-to-postdoc-checklist.html</guid>
+      <category>박사·포닥 &amp; 서울 이주</category>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+      <description>박사 디펜스 직후부터 포닥(박사후연구원) 출근 전까지 D-60·D-30·D-14·D-7·첫 주 타임라인과 학위논문 제출·졸업 행정, 임용계약서·4대보험·퇴직금·제출 서류, 전입신고·확정일자·자동차 주소 변경·이사 정산, 출근 전 영어 스피킹 루틴까지 한 장에 정리한 체크리스트입니다.</description>
+    </item>
     <item>
       <title>토익스피킹 IH Part 1·2 실전 템플릿 총정리｜억양·끊어 읽기·사진 묘사 30초 공식</title>
       <link>https://jihasim9-oss.github.io/posts/toeic-speaking-part1-part2-templates.html</link>
