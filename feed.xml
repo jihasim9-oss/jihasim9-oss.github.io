@@ -6,7 +6,15 @@
     <atom:link href="https://jihasim9-oss.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>박사 마무리와 서울 포닥 준비, 쇼트트랙, 영어 스피킹 공부 기록.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <item>
+      <title>쇼트트랙 입문자가 처음 알면 좋은 장비·복장 체크리스트｜헬멧·장갑·보호장비·스케이트 기본 가이드</title>
+      <link>https://jihasim9-oss.github.io/posts/short-track-beginner-gear-checklist.html</link>
+      <guid isPermaLink="true">https://jihasim9-oss.github.io/posts/short-track-beginner-gear-checklist.html</guid>
+      <category>쇼트트랙 &amp; 빙상장</category>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0900</pubDate>
+      <description>쇼트트랙을 처음 시작하는 입문자를 위해 1일 체험·기초 강습·개인 장비 단계별 준비 표, ISU 쇼트트랙 규정 기준 헬멧·컷 방지 장갑·목·정강이·무릎 보호대, 복장·양말 체크리스트, 스케이트화 대여 vs 구매와 날 관리법, 가방 소품까지 정리했습니다.</description>
+    </item>
     <item>
       <title>박사 마무리 &amp; 포닥 이직 준비 체크리스트｜학위논문·서류·이사·일정 한눈에 정리</title>
       <link>https://jihasim9-oss.github.io/posts/phd-to-postdoc-checklist.html</link>
