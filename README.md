@@ -17,6 +17,7 @@
 - `posts/phd-to-postdoc-checklist.html` — 넷째 글 (박사 마무리 & 포닥 이직 준비 체크리스트)
 - `posts/short-track-beginner-gear-checklist.html` — 다섯째 글 (쇼트트랙 입문 장비·복장 체크리스트)
 - `posts/toeic-speaking-part3-templates.html` — 여섯째 글 (토익스피킹 Part 3 즉흥 답변 2문장 공식 & IH 만능 표현 10개)
+- `posts/seoul-studio-parking-fee-checklist.html` — 일곱째 글 (서울 1인 자취방 주차·관리비·등기부등본 체크리스트 — 기계식 vs 자주식 비교)
 - `style.css` — 공통 스타일 원본 (라이트/다크 대응). 각 HTML의 `<style>` 블록에 같은 내용이 인라인되어 있어, 스타일을 바꿀 때는 `style.css`와 각 HTML의 `<style>` 블록을 함께 수정합니다.
 - `assets/favicon.svg` — 파비콘
 - `sitemap.xml`, `robots.txt`, `feed.xml`, `404.html`, `.nojekyll`
